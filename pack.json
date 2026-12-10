@@ -1,0 +1,1112 @@
+{
+  "format": "pack-v3",
+  "id": "dracula",
+  "version": "0.1.0",
+  "kind": "story",
+  "extends": "base",
+  "name": "The Count of Vellmoor",
+  "cover": "assets/cover.png",
+  "tagline": "The Count has taken Lenka. Bring her home before she's his.",
+  "engine_min": "0.1.0",
+  "playable": false,
+  "settings": [
+    {
+      "id": "length",
+      "label": "Length",
+      "options": [
+        {
+          "id": "short",
+          "label": "Short"
+        },
+        {
+          "id": "standard",
+          "label": "Standard"
+        }
+      ],
+      "default": "standard"
+    }
+  ],
+  "characters": {
+    "agnes": {
+      "name": "Sister Agnes Hallow",
+      "profile": {},
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Kore",
+        "style": "calm, dry, quietly stern",
+        "moods": {
+          "whisper": {
+            "style": "calm, dry, quietly stern; whispered inner aside"
+          }
+        }
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "anton": {
+      "name": "Anton Morosz",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Iapetus",
+        "style": "desperate, fatherly, breaking; processed, remembered",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "andrei": {
+      "name": "Andrei Morosz",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Orus",
+        "style": "tired, guarded, a brother's grief",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "count": {
+      "name": "The Count (Vlad)",
+      "profile": {},
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Algieba",
+        "style": "smooth, courtly, menacing",
+        "moods": {
+          "whisper": {
+            "style": "smooth, courtly, menacing; whispered"
+          }
+        }
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "dorka": {
+      "name": "Dorka Halasz",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Laomedeia",
+        "style": "sweet, coaxing, wrong",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "emeric": {
+      "name": "Emeric Lutz",
+      "profile": {},
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Fenrir",
+        "style": "nervous, fast, breathless",
+        "moods": {
+          "whisper": {
+            "style": "nervous, fast, breathless; whispered inner aside"
+          }
+        }
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "gerhardt": {
+      "name": "Gerhardt Albrecht",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Rasalgethi",
+        "style": "precise, lecturing, sorry",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "hanne": {
+      "name": "Hanne",
+      "profile": {},
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Sulafat",
+        "style": "wry, warm, tired",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "ilka": {
+      "name": "Ilka",
+      "profile": {},
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Achernar",
+        "style": "soft, dreamy, eerie",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "jakob": {
+      "name": "Jakob Brenner",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Puck",
+        "style": "giggling, quick, suddenly flat",
+        "moods": {
+          "whisper": {
+            "style": "giggling, quick, suddenly flat; whispered"
+          }
+        }
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "jozef": {
+      "name": "Jozef Kessel",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Achird",
+        "style": "gentle, rough-edged, at peace",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "lenka": {
+      "name": "Lenka Morosz",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Leda",
+        "style": "young, earnest, stubborn",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "ludmila": {
+      "name": "Ludmila",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Leda",
+        "style": "hushed, resolute, a letter read aloud; processed softer",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "marta": {
+      "name": "Marta Varga",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Aoede",
+        "style": "soft, frightened, loving",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "oskar": {
+      "name": "Father Oskar",
+      "profile": {},
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Umbriel",
+        "style": "hollow, distant, sorrowful",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "ursula": {
+      "name": "Mother Ursula",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Vindemiatrix",
+        "style": "stern, cold, grieving",
+        "moods": {}
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "vadoma": {
+      "name": "Old Vadoma",
+      "profile": {
+        "notes": "Voice audition pending."
+      },
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Gacrux",
+        "style": "old, husky, amused",
+        "moods": {
+          "whisper": {
+            "style": "old, husky, amused; whispered"
+          }
+        }
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    },
+    "wren": {
+      "name": "Wren Kessel",
+      "profile": {},
+      "voice": {
+        "engine": "gemini-tts",
+        "voice": "Erinome",
+        "style": "flat, terse, matter-of-fact",
+        "moods": {
+          "whisper": {
+            "style": "flat, terse, matter-of-fact; whispered inner aside"
+          }
+        }
+      },
+      "presentation": {
+        "default": {
+          "portrait": {
+            "type": "pool",
+            "refs": []
+          },
+          "mouths": {
+            "type": "pool",
+            "refs": []
+          },
+          "anchor": {
+            "type": "pool",
+            "refs": []
+          }
+        },
+        "moods": {}
+      }
+    }
+  },
+  "assets": {
+    "painting.cover": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.cover.webp"
+    },
+    "foe.banquet-statues": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.banquet-statues.webp"
+    },
+    "foe.catacomb-wights": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.catacomb-wights.webp"
+    },
+    "foe.count~phase-1": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.count~phase-1.webp"
+    },
+    "foe.count~phase-2": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.count~phase-2.webp"
+    },
+    "foe.count~phase-3": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.count~phase-3.webp"
+    },
+    "foe.count~silhouette": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.count~silhouette.webp"
+    },
+    "foe.drowned-dead": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.drowned-dead.webp"
+    },
+    "foe.heart-of-sorrow": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.heart-of-sorrow.webp"
+    },
+    "foe.level-1": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.level-1.webp"
+    },
+    "foe.level-2": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.level-2.webp"
+    },
+    "foe.level-3": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.level-3.webp"
+    },
+    "foe.level-4": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.level-4.webp"
+    },
+    "foe.vampire-spawn": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.vampire-spawn.webp"
+    },
+    "foe.werewolf": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.werewolf.webp"
+    },
+    "foe.wight-double": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/foe.wight-double.webp"
+    },
+    "glow.cover": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/glow.cover.webp"
+    },
+    "item.come-home-letter": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/item.come-home-letter.webp"
+    },
+    "item.funeral-nail": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/item.funeral-nail.webp"
+    },
+    "item.holy-water": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/item.holy-water.webp"
+    },
+    "item.host": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/item.host.webp"
+    },
+    "item.lantern-of-saint-ysolde": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/item.lantern-of-saint-ysolde.webp"
+    },
+    "item.oskar-riddle": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/item.oskar-riddle.webp"
+    },
+    "item.pressed-flower": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/item.pressed-flower.webp"
+    },
+    "item.sergiu-blade": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/item.sergiu-blade.webp"
+    },
+    "painting.blade-tomb~ahead-corridor": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.blade-tomb~ahead-corridor.webp"
+    },
+    "painting.blade-tomb~ahead-wall": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.blade-tomb~ahead-wall.webp"
+    },
+    "painting.blade-tomb~left-corridor": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.blade-tomb~left-corridor.webp"
+    },
+    "painting.blade-tomb~left-wall": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.blade-tomb~left-wall.webp"
+    },
+    "painting.blade-tomb~right-corridor": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.blade-tomb~right-corridor.webp"
+    },
+    "painting.blade-tomb~right-wall": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.blade-tomb~right-wall.webp"
+    },
+    "painting.castle-basement-map": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.castle-basement-map.webp"
+    },
+    "painting.castle-halls~ahead-corridor": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.castle-halls~ahead-corridor.webp"
+    },
+    "painting.castle-halls~ahead-wall": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.castle-halls~ahead-wall.webp"
+    },
+    "painting.castle-halls~left-corridor": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.castle-halls~left-corridor.webp"
+    },
+    "painting.castle-halls~left-wall": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.castle-halls~left-wall.webp"
+    },
+    "painting.castle-halls~right-corridor": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.castle-halls~right-corridor.webp"
+    },
+    "painting.castle-halls~right-wall": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.castle-halls~right-wall.webp"
+    },
+    "painting.castle-main-map": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.castle-main-map.webp"
+    },
+    "painting.castle-tower-map": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.castle-tower-map.webp"
+    },
+    "painting.ch1-the-mists": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.ch1-the-mists.webp"
+    },
+    "painting.ch2-the-hunt": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.ch2-the-hunt.webp"
+    },
+    "painting.ch3-the-truth": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.ch3-the-truth.webp"
+    },
+    "painting.ch4-the-castle": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.ch4-the-castle.webp"
+    },
+    "painting.count-strike~darkness": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.count-strike~darkness.webp"
+    },
+    "painting.count-strike~destroy-the-blade": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.count-strike~destroy-the-blade.webp"
+    },
+    "painting.count-strike~replace-a-hero": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.count-strike~replace-a-hero.webp"
+    },
+    "painting.count-strike~win-lenka": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.count-strike~win-lenka.webp"
+    },
+    "painting.count-takes-lenka": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.count-takes-lenka.webp"
+    },
+    "painting.finale-loss~houses-fall": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.finale-loss~houses-fall.webp"
+    },
+    "painting.finale-loss~turned": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.finale-loss~turned.webp"
+    },
+    "painting.finale-loss~valley-falls": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.finale-loss~valley-falls.webp"
+    },
+    "painting.finale-win~lenka-lost": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.finale-win~lenka-lost.webp"
+    },
+    "painting.finale-win~rescued": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.finale-win~rescued.webp"
+    },
+    "painting.lair~family-crypt": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.lair~family-crypt.webp"
+    },
+    "painting.lair~his-study": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.lair~his-study.webp"
+    },
+    "painting.lair~the-height": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.lair~the-height.webp"
+    },
+    "painting.n1-burgomasters-house": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n1-burgomasters-house.webp"
+    },
+    "painting.n1-fortune-reading": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n1-fortune-reading.webp"
+    },
+    "painting.n1-lantern-and-bell": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n1-lantern-and-bell.webp"
+    },
+    "painting.n1-long-night": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n1-long-night.webp"
+    },
+    "painting.n1-open-grave": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n1-open-grave.webp"
+    },
+    "painting.n2-burgomasters-funeral": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n2-burgomasters-funeral.webp"
+    },
+    "painting.n23-catacombs-of-saint-ysolde": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n23-catacombs-of-saint-ysolde.webp"
+    },
+    "painting.n23-sergius-blade": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n23-sergius-blade.webp"
+    },
+    "painting.n3-fly-eaters-cell": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n3-fly-eaters-cell.webp"
+    },
+    "painting.n4-earth-boxes": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n4-earth-boxes.webp"
+    },
+    "painting.n4-finding-the-tome": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n4-finding-the-tome.webp"
+    },
+    "painting.n5-banquet": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n5-banquet.webp"
+    },
+    "painting.n5-drawbridge": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n5-drawbridge.webp"
+    },
+    "painting.n5-flooded-room": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n5-flooded-room.webp"
+    },
+    "painting.n5-heart-of-sorrow": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n5-heart-of-sorrow.webp"
+    },
+    "painting.n5-portrait-gallery": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n5-portrait-gallery.webp"
+    },
+    "painting.n5-the-swap": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.n5-the-swap.webp"
+    },
+    "painting.nx-midnight-procession": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.nx-midnight-procession.webp"
+    },
+    "painting.nx-pressed-flower": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.nx-pressed-flower.webp"
+    },
+    "painting.opening": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.opening.webp"
+    },
+    "painting.tower-opening": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.tower-opening.webp"
+    },
+    "painting.trap-falling-rocks": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.trap-falling-rocks.webp"
+    },
+    "painting.trap-pit": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.trap-pit.webp"
+    },
+    "painting.vellmoor-map": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.vellmoor-map.webp"
+    },
+    "painting.ysolde-catacombs~ahead-corridor": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.ysolde-catacombs~ahead-corridor.webp"
+    },
+    "painting.ysolde-catacombs~ahead-wall": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.ysolde-catacombs~ahead-wall.webp"
+    },
+    "painting.ysolde-catacombs~left-corridor": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.ysolde-catacombs~left-corridor.webp"
+    },
+    "painting.ysolde-catacombs~left-wall": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.ysolde-catacombs~left-wall.webp"
+    },
+    "painting.ysolde-catacombs~right-corridor": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.ysolde-catacombs~right-corridor.webp"
+    },
+    "painting.ysolde-catacombs~right-wall": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/painting.ysolde-catacombs~right-wall.webp"
+    },
+    "place.bazaar": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/place.bazaar.webp"
+    },
+    "place.citadel": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/place.citadel.webp"
+    },
+    "place.sanctuary": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/place.sanctuary.webp"
+    },
+    "place.village": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/place.village.webp"
+    },
+    "portrait.agnes": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.agnes.webp"
+    },
+    "portrait.andrei": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.andrei.webp"
+    },
+    "portrait.anton": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.anton.webp"
+    },
+    "portrait.dorka": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.dorka.webp"
+    },
+    "portrait.emeric": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.emeric.webp"
+    },
+    "portrait.gerhardt": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.gerhardt.webp"
+    },
+    "portrait.hanne": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.hanne.webp"
+    },
+    "portrait.jakob": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.jakob.webp"
+    },
+    "portrait.jozef": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.jozef.webp"
+    },
+    "portrait.lenka": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.lenka.webp"
+    },
+    "portrait.lenka~revealed": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.lenka~revealed.webp"
+    },
+    "portrait.oskar": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.oskar.webp"
+    },
+    "portrait.ursula": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.ursula.webp"
+    },
+    "portrait.vadoma": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.vadoma.webp"
+    },
+    "portrait.wren": {
+      "type": "atomic",
+      "kind": "image",
+      "file": "assets/portrait.wren.webp"
+    }
+  },
+  "overrides": {
+    "characters": {
+      "narrator": {
+        "op": "extend",
+        "value": {
+          "voice": {
+            "engine": "gemini-tts",
+            "voice": "Charon",
+            "style": "slow, low, ominous storyteller",
+            "moods": {}
+          }
+        }
+      }
+    },
+    "assets": {},
+    "quests": {}
+  }
+}
